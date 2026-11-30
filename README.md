@@ -137,6 +137,12 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 - [TikTok API on EveryInfra](https://everyinfra.com/en/tiktok-api?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python): every TikTok action, with prices and live health
 - Other examples: [google-maps-scraper](https://github.com/everyinfra/google-maps-scraper) · [instagram-scraper-python](https://github.com/everyinfra/instagram-scraper-python) · [tiktok-trends-api](https://github.com/everyinfra/tiktok-trends-api) · [douyin-api-python](https://github.com/everyinfra/douyin-api-python)
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 MIT
