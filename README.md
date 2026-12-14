@@ -1,5 +1,9 @@
 # TikTok Scraper Python
 
+> **This repo has moved to [tiktok-api](https://github.com/everyinfra/tiktok-api).** It is archived and no longer updated.
+>
+> **已并入 [tiktok-api](https://github.com/everyinfra/tiktok-api)**，这个仓不再更新。
+
 Scrape TikTok from Python: search videos by keyword, then pull the comments of any video with likes, reply counts and timestamps. No browser, no signing tricks and no proxy: each call is one POST request to the EveryInfra API.
 
 Also covers: TikTok scraper API, how to scrape TikTok comments.
@@ -24,8 +28,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 | [`tiktok/search`](https://everyinfra.com/en/tiktok-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) | $0.56 | 10 in our test |
 | [`tiktok/comments`](https://everyinfra.com/en/tiktok-api/comments?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) | $0.56 | 20 in our test |
 
-- You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) for how to claim it.
+- You pay per call, not per month. Failed calls are not charged.
 
 ## What you get
 
