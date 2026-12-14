@@ -15,17 +15,17 @@ python main.py search "python tutorial" --out videos.csv
 python main.py comments https://www.tiktok.com/@user/video/<id> --out comments.csv
 ```
 
-Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python#quickstart). Without `--out`, the script prints the first three rows as JSON.
+Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_quickstart#quickstart). Without `--out`, the script prints the first three rows as JSON.
 
 ## Price
 
 | Call | Price per 1,000 calls | Rows per call |
 |---|---|---|
-| [`tiktok/search`](https://everyinfra.com/en/tiktok-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python) | $0.56 | 10 in our test |
-| [`tiktok/comments`](https://everyinfra.com/en/tiktok-api/comments?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python) | $0.56 | 20 in our test |
+| [`tiktok/search`](https://everyinfra.com/en/tiktok-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) | $0.56 | 10 in our test |
+| [`tiktok/comments`](https://everyinfra.com/en/tiktok-api/comments?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) | $0.56 | 20 in our test |
 
 - You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python) for how to claim it.
+- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_pricing) for how to claim it.
 
 ## What you get
 
@@ -59,7 +59,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 
 Also returned, named as on the platform: `music`, `is_ad`, `is_pinned`, `is_sponsored`, `is_slideshow`, `has_shop_product`, `author_bio`, `author_is_verified`, `author_is_private`, `author_is_seller`, `author_following_count`, `author_like_count`, `author_video_count`.
 
-Full parameter list: [TikTok search API](https://everyinfra.com/en/tiktok-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python).
+Full parameter list: [TikTok search API](https://everyinfra.com/en/tiktok-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_search).
 
 ### `comments`
 
@@ -76,7 +76,7 @@ Full parameter list: [TikTok search API](https://everyinfra.com/en/tiktok-api/se
 
 Also returned, named as on the platform: `reply_to_id`, `is_reply`, `liked_by_author`, `pinned_by_author`.
 
-Full parameter list: [TikTok comments API](https://everyinfra.com/en/tiktok-api/comments?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python).
+Full parameter list: [TikTok comments API](https://everyinfra.com/en/tiktok-api/comments?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_comments).
 
 ## Tested
 
@@ -130,11 +130,11 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 - Slow actions (Instagram `user_posts`, for example) answer with a `job_id`. The script polls `GET /api/v1/jobs/{job_id}` every 5 seconds; polling is free.
 - Errors come back as JSON with a code, a message and whether you were charged. A missing parameter returns 422 before any charge.
-- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python).
+- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_how_it_works).
 
 ## More
 
-- [TikTok API on EveryInfra](https://everyinfra.com/en/tiktok-api?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python): every TikTok action, with prices and live health
+- [TikTok API on EveryInfra](https://everyinfra.com/en/tiktok-api?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-scraper-python&utm_content=en_more): every TikTok action, with prices and live health
 - Other examples: [google-maps-scraper](https://github.com/everyinfra/google-maps-scraper) · [instagram-scraper-python](https://github.com/everyinfra/instagram-scraper-python) · [tiktok-trends-api](https://github.com/everyinfra/tiktok-trends-api) · [douyin-api-python](https://github.com/everyinfra/douyin-api-python)
 
 <!-- company-info -->
